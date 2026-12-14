@@ -68,8 +68,10 @@ p{margin:0}
 .section{padding-block:var(--section)}
 
 /* type */
-.display{font-family:var(--f-display);font-weight:400;text-transform:uppercase;color:var(--mocha);font-size:clamp(46px,5.8vw,82px);line-height:.94;letter-spacing:.002em;padding-bottom:.22em}
-.script{font-family:var(--f-script);font-weight:400;text-transform:none;color:var(--pink);font-size:1.18em;line-height:0;letter-spacing:0;display:inline-block;transform:rotate(-7deg) translateY(.06em);margin-left:.06em;padding-right:.12em}
+.display{font-family:var(--f-display);font-weight:400;text-transform:uppercase;color:var(--mocha);font-size:clamp(44px,5vw,72px);line-height:1.04;letter-spacing:.004em}
+.d-line{display:block;white-space:nowrap}
+.script{display:block;font-family:var(--f-script);font-weight:400;text-transform:none;color:var(--pink);font-size:.9em;line-height:1.1;letter-spacing:0;margin:.04em 0 0 -.03em;padding-right:.15em;white-space:nowrap}
+@media (max-width:767px){.d-line,.script{white-space:normal}}
 .h3{font-size:24px;line-height:32px;font-weight:700;letter-spacing:-.01em}
 .lead{font-size:18px;line-height:29px;color:var(--mocha-soft);max-width:34em}
 .label{font-family:var(--f-body);font-size:12px;line-height:20px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--mocha)}
@@ -150,21 +152,21 @@ p{margin:0}
 .web.on{opacity:1}
 
 /* ---------------- HERO ---------------- */
-.hero{position:relative;overflow:hidden;padding-top:20px;padding-bottom:72px;--mega:clamp(68px,13.6vw,198px)}
+.hero{position:relative;overflow:hidden;padding-top:20px;padding-bottom:72px;--mega:clamp(68px,11.9vw,172px)}
 .hero > .wrap{position:relative;z-index:1}
 .hero-bar{display:flex;justify-content:space-between;align-items:flex-start;gap:32px}
 .hero-note{max-width:300px;font-size:11px;line-height:15px;letter-spacing:.05em;text-transform:uppercase;text-align:justify;font-weight:600;color:var(--mocha)}
 .hero-note::before{content:"///";display:block;font-family:var(--f-body);color:var(--pink);font-weight:700;letter-spacing:.1em;margin-bottom:8px;font-size:15px}
 .hero-stage{position:relative;margin-top:14px}
-.mega{font-family:var(--f-display);font-weight:400;text-transform:uppercase;color:var(--mocha);font-size:var(--mega);line-height:.86;letter-spacing:-.004em;display:flex;flex-direction:column;margin:0;position:relative;z-index:1}
+.mega{font-family:var(--f-display);font-weight:400;text-transform:uppercase;color:var(--mocha);font-size:var(--mega);line-height:.9;letter-spacing:-.004em;display:flex;flex-direction:column;margin:0;position:relative;z-index:1}
 .mega .l1{align-self:flex-start}
 .mega .l2{align-self:flex-start}
-.mega .tagline{position:absolute;z-index:4;left:24%;top:41%;font-family:var(--f-script);font-weight:400;text-transform:none;color:var(--pink);font-size:calc(var(--mega)*.62);line-height:1;letter-spacing:0;white-space:nowrap;transform:rotate(-8deg);text-shadow:0 1px 0 rgba(240,229,219,.6);pointer-events:none}
-.est{position:relative;z-index:3;display:flex;gap:44px;margin-top:26px}
+.mega .tagline{display:block;align-self:flex-start;font-family:var(--f-script);font-weight:400;text-transform:none;color:var(--pink);font-size:calc(var(--mega)*.36);line-height:1.15;letter-spacing:0;white-space:nowrap;margin:.2em 0 0 -.02em;padding-right:.2em}
+.est{position:relative;z-index:3;display:flex;gap:44px;margin-top:30px}
 .est div{font-size:11px;line-height:14px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mocha)}
 .est div::after{content:"";display:block;width:14px;height:2px;background:var(--pink);margin-top:6px;border-radius:2px}
 
-.stack{position:absolute;z-index:2;right:-1%;top:-2%;width:39%;aspect-ratio:1.22;perspective:1800px}
+.stack{position:absolute;z-index:2;right:-1%;top:2%;width:38%;aspect-ratio:1.22;perspective:1800px}
 .frame{position:absolute;border-radius:12px;background:var(--sand-light);box-shadow:var(--shadow-lift);overflow:hidden;border:1px solid rgba(47,44,27,.1);transform-style:preserve-3d;transition:transform 900ms var(--ease-spring),box-shadow 600ms var(--ease)}
 .frame-bar{height:26px;display:flex;align-items:center;gap:6px;padding:0 12px;background:#EDE2D6;border-bottom:1px solid rgba(47,44,27,.07)}
 .frame-bar i{width:8px;height:8px;border-radius:50%;background:#D6C7B7}
@@ -174,17 +176,17 @@ p{margin:0}
 .frame-shot img{width:100%;height:auto}
 .f-back-l{width:62%;left:-2%;top:14%;transform:rotateY(18deg) rotateZ(-4deg) translateZ(-120px);z-index:1}
 .f-back-r{width:62%;right:-2%;top:6%;transform:rotateY(-18deg) rotateZ(4deg) translateZ(-120px);z-index:1}
-.f-front{width:76%;left:12%;top:24%;z-index:3;transform:translateZ(0) rotateZ(-1.5deg)}
+.f-front{width:76%;left:12%;top:24%;z-index:3;transform:translateZ(0)}
 .stack:hover .f-back-l{transform:rotateY(14deg) rotateZ(-5deg) translate3d(-18px,6px,-120px)}
 .stack:hover .f-back-r{transform:rotateY(-14deg) rotateZ(5deg) translate3d(18px,-6px,-120px)}
-.stack:hover .f-front{transform:translate3d(0,-8px,0) rotateZ(0deg)}
+.stack:hover .f-front{transform:translate3d(0,-8px,0)}
 .stack-tag{position:absolute;z-index:4;display:flex;align-items:center;gap:10px;padding:10px 14px 10px 10px;background:var(--sand-light);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow-soft);font-size:13px;line-height:18px;color:var(--mocha-deep)}
 .stack-tag b{font-family:var(--f-head);font-weight:700;display:block}
 .stack-tag span{color:var(--mocha-soft)}
 .stack-tag .dot{position:relative;width:34px;height:34px;border-radius:9px;background:var(--pink);display:grid;place-items:center;color:var(--mocha-deep)}
 .stack-tag .dot svg{width:18px;height:18px}
 .stack-tag .dot::after{content:"";position:absolute;inset:-4px;border-radius:12px;border:1px solid var(--pink);opacity:0;animation:ping 3.2s var(--ease) infinite}
-.tag-1{left:-10%;bottom:-2%;animation:floaty 6.5s ease-in-out infinite}
+.tag-1{right:4%;bottom:-10%;animation:floaty 6.5s ease-in-out infinite}
 @keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
 @keyframes ping{0%{opacity:.8;transform:scale(.85)}70%,100%{opacity:0;transform:scale(1.25)}}
 
@@ -199,13 +201,12 @@ p{margin:0}
   .hero{--mega:clamp(64px,19vw,190px)}
   .hero-note{display:none}
   .stack{position:relative;right:auto;top:auto;width:100%;max-width:620px;margin:36px auto 0}
-  .mega .tagline{top:40%;left:12%}
   .hero-foot{grid-template-columns:1fr;margin-top:40px}
-  .tag-1{left:0;bottom:-4%}
+  .tag-1{right:2%;bottom:-6%}
 }
 @media (max-width:640px){
   .hero{--mega:23.5vw}
-  .mega .tagline{top:50%;left:16%;font-size:calc(var(--mega)*.5)}
+  .mega .tagline{font-size:calc(var(--mega)*.42)}
   .stack{aspect-ratio:auto;perspective:none}
   .f-back-l,.f-back-r,.stack-tag{display:none}
   .f-front{position:relative;width:100%;left:0;top:0;transform:none}
@@ -258,9 +259,7 @@ p{margin:0}
 .work-note{font-size:14px;line-height:21px;color:var(--mocha-soft);max-width:300px}
 .work-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
 .work-card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:var(--r-card);background:var(--sand-light);overflow:hidden;text-decoration:none;transition:transform 600ms var(--ease-spring),box-shadow 500ms var(--ease),border-color 300ms var(--ease)}
-.work-card:nth-child(2){transform:translateY(28px)}
 .work-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lift);border-color:var(--pink)}
-.work-card:nth-child(2):hover{transform:translateY(22px)}
 .work-viewport{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--sand)}
 .work-viewport img{width:100%;height:auto;transform:translateY(0);transition:transform 4.2s cubic-bezier(.45,.05,.35,1)}
 .work-card:hover .work-viewport img{transform:translateY(var(--shift,-40%))}
@@ -272,7 +271,7 @@ p{margin:0}
 .work-card:hover .arrow-circle{background:var(--pink);border-color:var(--pink);color:var(--mocha-deep);transform:rotate(-45deg)}
 .work-tags{display:flex;gap:6px;flex-wrap:wrap;padding:0 22px 22px;margin-top:-6px}
 .work-tags span{font-size:12px;line-height:18px;padding:4px 10px;border:1px solid var(--line);border-radius:999px;color:var(--mocha-soft)}
-@media (max-width:980px){.work-grid{grid-template-columns:1fr 1fr}.work-card:nth-child(2),.work-card:nth-child(2):hover{transform:none}.work-card:last-child{grid-column:1/-1}.work-card:last-child .work-viewport{aspect-ratio:16/8}}
+@media (max-width:980px){.work-grid{grid-template-columns:1fr 1fr}.work-card:last-child{grid-column:1/-1}.work-card:last-child .work-viewport{aspect-ratio:16/8}}
 @media (max-width:640px){.work-grid{grid-template-columns:1fr}.work-card:last-child .work-viewport{aspect-ratio:4/3}}
 
 /* ---------------- PROCESS (mocha band) ---------------- */
@@ -301,11 +300,11 @@ p{margin:0}
 
 /* ---------------- STUDIO (pink card) ---------------- */
 .studio-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:72px;align-items:center}
-.studio-card{position:relative;border-radius:24px;background:var(--pink);color:var(--mocha-deep);padding:52px 48px 46px;overflow:hidden;min-height:470px;display:flex;flex-direction:column;justify-content:space-between;gap:36px;transform:rotate(-1.2deg);box-shadow:0 30px 60px -30px rgba(252,117,180,.7)}
+.studio-card{position:relative;border-radius:24px;background:var(--pink);color:var(--mocha-deep);padding:52px 48px 46px;overflow:hidden;min-height:470px;display:flex;flex-direction:column;justify-content:space-between;gap:36px;box-shadow:0 30px 60px -30px rgba(252,117,180,.7)}
 .studio-card img{width:210px;position:relative}
 .studio-card > div{position:relative}
-.studio-quote{font-family:var(--f-display);font-weight:400;text-transform:uppercase;font-size:44px;line-height:46px;color:var(--mocha-deep);position:relative;max-width:12em}
-.studio-quote .script{color:var(--sand);font-size:1.3em;text-shadow:0 2px 0 rgba(47,44,27,.12)}
+.studio-quote{font-family:var(--f-display);font-weight:400;text-transform:uppercase;font-size:44px;line-height:46px;color:var(--mocha-deep);position:relative}
+.studio-quote .script{color:var(--sand);font-size:1.1em}
 .studio-sign{font-size:12px;line-height:18px;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:var(--mocha-deep);position:relative}
 .studio-stats{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:16px 32px;position:relative;padding-top:20px;margin-top:20px;border-top:1px solid rgba(47,44,27,.25)}
 .studio-stats div{display:flex;flex-direction:column;gap:2px}
@@ -319,7 +318,7 @@ p{margin:0}
 .principle span{font-size:15px;line-height:24px;color:var(--mocha-soft)}
 @media (max-width:900px){
   .studio-grid{grid-template-columns:1fr;gap:48px}
-  .studio-card{min-height:0;padding:40px 28px;transform:none}
+  .studio-card{min-height:0;padding:40px 28px}
   .studio-quote{font-size:34px;line-height:38px}
   .studio-stats{grid-template-columns:repeat(2,auto)}
 }
@@ -329,8 +328,8 @@ p{margin:0}
 .cta{position:relative;background:var(--mocha-deep);color:var(--sand);overflow:hidden}
 .cta-inner{position:relative;z-index:1;display:flex;flex-direction:column;align-items:flex-start;gap:30px;padding-block:104px}
 .cta .label{color:var(--sand)}
-.cta h2{font-family:var(--f-display);font-weight:400;text-transform:uppercase;font-size:clamp(54px,9.2vw,140px);line-height:.9;color:var(--sand);max-width:14ch;padding-bottom:.2em}
-.cta h2 .script{font-size:1.05em}
+.cta h2{font-family:var(--f-display);font-weight:400;text-transform:uppercase;font-size:clamp(54px,9.2vw,140px);line-height:.9;color:var(--sand)}
+.cta h2 .script{font-size:.86em}
 .cta-row{display:flex;align-items:center;gap:28px;flex-wrap:wrap}
 .cta-aside{display:flex;align-items:center;gap:16px;font-size:17px;line-height:26px;color:rgba(240,229,219,.82)}
 .cta-aside::before{content:"";flex:none;width:44px;height:2px;background:var(--pink);border-radius:2px}
@@ -389,7 +388,6 @@ p{margin:0}
 /* reveal: 400ms subtle, never hides content in the first frame */
 .rv{transition:opacity var(--t-reveal) var(--ease),transform 700ms var(--ease-spring)}
 .rv.pending{opacity:0;transform:translateY(18px)}
-.studio-card.rv.pending{transform:rotate(-1.2deg) translateY(18px)}
 .rv.d1{transition-delay:80ms}.rv.d2{transition-delay:160ms}.rv.d3{transition-delay:240ms}
 
 /* hero entrance */
@@ -410,7 +408,6 @@ p{margin:0}
   *,*::before,*::after{animation:none!important;transition-duration:1ms!important;scroll-behavior:auto!important}
   .btn{transform:none}
   .rv.pending{opacity:1;transform:none}
-  .studio-card.rv.pending{transform:rotate(-1.2deg)}
   .work-card:hover .work-viewport img{transform:none}
 }
 </style>
@@ -529,7 +526,7 @@ p{margin:0}
     <div class="wrap split">
       <div class="split-head">
         <div class="label label-row rv">Our Services</div>
-        <h2 class="display rv d1">Design, develop and <span class="script">elevate</span></h2>
+        <h2 class="display rv d1"><span class="d-line">Design,</span> <span class="d-line">develop and</span> <span class="script">elevate</span></h2>
         <p class="lead rv d2">Every site starts with your goals and your customers. We shape the strategy, design every screen by hand and build it to load fast on every device.</p>
         <div class="rv d3"><a class="btn btn-outline" href="#contact">Discuss your project</a></div>
       </div>
@@ -574,7 +571,7 @@ p{margin:0}
       <div class="work-head">
         <div class="left">
           <div class="label label-row rv">Selected Work</div>
-          <h2 class="display rv d1">Designed, built and <span class="script">launched</span></h2>
+          <h2 class="display rv d1"><span class="d-line">Designed, built and</span> <span class="script">launched</span></h2>
         </div>
         <p class="work-note rv d2">Live products, each with its own audience and voice. Hover a project to scroll the page, click to visit the live site.</p>
       </div>
@@ -628,7 +625,7 @@ p{margin:0}
     <div class="wrap">
       <div class="process-head">
         <div class="label label-row rv">Our Process</div>
-        <h2 class="display rv d1">A clear path from idea to <span class="script">launch</span></h2>
+        <h2 class="display rv d1"><span class="d-line">A clear path</span> <span class="d-line">from idea to</span> <span class="script">launch</span></h2>
         <p class="lead rv d2">You always know what is happening, what comes next and what we need from you.</p>
       </div>
       <div class="steps">
@@ -668,7 +665,7 @@ p{margin:0}
         <canvas class="web" data-web="studio" aria-hidden="true"></canvas>
         <img src="assets/bws-mark-on-pink.png" alt="Bio Web Studios monogram" width="210" height="74">
         <div>
-          <p class="studio-quote">Made for one business only. <span class="script">Yours.</span></p>
+          <p class="studio-quote"><span class="d-line">Made for one</span> <span class="d-line">business only.</span> <span class="script">Yours.</span></p>
           <p class="studio-sign" style="margin-top:22px">The Bio Web Studios promise</p>
           <div class="studio-stats">
             <div><b>1 year</b><span>Designing and building</span></div>
@@ -679,7 +676,7 @@ p{margin:0}
       </div>
       <div class="studio-copy">
         <div class="label label-row rv">About the Studio</div>
-        <h2 class="display rv d1">Strategy <span class="script">meets</span> craft</h2>
+        <h2 class="display rv d1"><span class="d-line">Strategy meets</span> <span class="script">craft</span></h2>
         <p class="lead rv d2">Bio Web Studios has spent the past year designing and building websites for businesses that want to look as good online as they are in person. We are a focused studio by choice. Every project gets real strategy, careful design and clean code, and every client works directly with the people building their site.</p>
         <div class="principles">
           <div class="principle rv"><b>Built around you</b><span>No templates. Your site is designed from your goals, your customers and your brand.</span></div>
@@ -696,7 +693,7 @@ p{margin:0}
     <canvas class="web" data-web="cta" aria-hidden="true"></canvas>
     <div class="wrap cta-inner">
       <div class="label label-row rv">Ready to create something meaningful?</div>
-      <h2 class="rv d1">Let’s build your next <span class="script">chapter</span></h2>
+      <h2 class="rv d1"><span class="d-line">Let’s build your</span> <span class="script">next chapter</span></h2>
       <div class="cta-row rv d2">
         <a class="btn btn-pink shine" href="#contact">Start a Project <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a>
         <p class="cta-aside">Thoughtful websites for ambitious ideas.</p>
@@ -709,7 +706,7 @@ p{margin:0}
     <div class="wrap contact-grid">
       <div class="contact-info">
         <div class="label label-row rv">Start a Project</div>
-        <h2 class="display rv d1">Tell us about your <span class="script">business</span></h2>
+        <h2 class="display rv d1"><span class="d-line">Tell us about</span> <span class="script">your business</span></h2>
         <p class="lead rv d2">Share a few details and we will reply within one business day with next steps and a time to talk.</p>
         <div class="contact-lines rv d3">
           <div><span>Email</span><span id="email-text">hello@biowebstudio.com</span></div>
